@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+
+
+@font-face {
+  font-family:'cabine' ;
+
+
+  src: url("./assets/fonts/ClashGrotesk-Regular.otf");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family:'cabineBold' ;
+
+  src: url("./assets/fonts/ClashGrotesk-Bold.otf");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family:'cabine-medium' ;
+
+  src: url("./assets/fonts/ClashGrotesk-Medium.otf");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-cabine: cabine, sans-serif;
+  --font-cabineBold: cabineBold, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-cabine);
+  }
+}
+
+
+@keyframes spin-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
+@keyframes spin-slower {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slower {
+  animation: spin-slower 6s linear infinite;
+}
+
+@keyframes spin-fast {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-fast {
+  animation: spin-fast 0.5s linear infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
